@@ -1,0 +1,2 @@
+[27/11/2026 20:35:16] *** teste a rejoint le chat ***
+[27/11/2026 20:35:41] *** teste est parti ***

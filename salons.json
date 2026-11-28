@@ -1,0 +1,12 @@
+{
+  "salons": [
+    {
+      "port": 5000,
+      "nom": "Salon sans nom"
+    },
+    {
+      "port": 5001,
+      "nom": "salle2"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "machines": [
+    {
+      "ip": "127.0.0.1",
+      "nom": "Sev",
+      "salles": [
+        {
+          "port": 5000,
+          "nom": "Salon 1"
+        }
+      ]
+    }
+  ]
+}
